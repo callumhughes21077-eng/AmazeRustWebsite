@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amaze Rust</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Amaze Rust</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#join">Join</a>
+        <a href="#discord">Discord</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Amaze Rust</h1>
+    <p>Your new home in the Rust world — fair play, active admins, and weekly wipes.</p>
+    <a href="#join" class="btn">Join the Server</a>
+</section>
+
+<section id="about" class="section">
+    <h2>About Amaze Rust</h2>
+    <p>Amaze Rust is a clean, optimized Rust server built for players who want smooth gameplay, fair progression, and an active community.</p>
+</section>
+
+<section id="features" class="section features">
+    <h2>Server Features</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>⚙ Optimized Performance</h3>
+            <p>No lag, fast restarts, and weekly wipes.</p>
+        </div>
+        <div class="card">
+            <h3>🛡 Fair Gameplay</h3>
+            <p>Balanced rates and active moderation.</p>
+        </div>
+        <div class="card">
+            <h3>🤝 Community Focused</h3>
+            <p>Friendly players, active Discord, and great events.</p>
+        </div>
+    </div>
+</section>
+
+<section id="join" class="section join">
+    <h2>How to Join</h2>
+    <p>Open Rust → Press F1 → Paste this:</p>
+    <code>client.connect YOUR-IP-HERE:28015</code>
+</section>
+
+<section id="discord" class="section discord">
+    <h2>Join Our Discord</h2>
+    <p>Stay updated with wipes, events, and announcements.</p>
+    <a href="#" class="btn">Join Discord</a>
+</section>
+
+<footer>
+    <p>© 2025 Amaze Rust — All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+// Add future interactivity here if needed
+console.log("Amaze Rust website loaded.");
